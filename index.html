@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+ <header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">N</div>
+        <div>
+            <h1>NETRA</h1>
+            <P>ROBOT MISSION CONTROL</P>
+        </div>
+    </div>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#fleet">Fleet</a>
+        <a href="telemetry">Telemetry</a>
+        <a href="#alerts">Alerts</a>
+    </nav>
+    <div class="header-right">
+        <span class="online-dot"></span>
+        <span>SYSTEM ONLINE</span>
+        <strong id="clock">--:--:--</strong>
+        <button id="dispatch-open">+ Dispatch Mission</button>
+
+       </div>
+ </header> 
+
+ <main class="page">
+      <section class="kpi-grid">
+          <article class="kpi-card">
+            <span>ROVERS ONLINE</span>
+            <h2 id="online-count">0/0</h2>
+            <p>Active rover units</p>
+          </article>
+          <article class="kpi-card">
+                <span>AVERAGE BATTERY</span>
+                <h2 id="average-battery">00%</h2>
+                <p>Fleet battery level</p>
+
+            </article>
+            <article class="kpi-card">
+                <span>OPEN ALERTS</span>
+                <h2 id="alert-count">0</h2>
+                <p>Requires Attention</p>
+
+            </article>
+            <article class="kpi-card">
+                <span>MISSIONS ACTIVE</span>
+                <h2 id="active-missions">0</h2>
+                <p>Currently running missions</p>
+
+            </article>
+        </section>
+        
+    
+
+     </main>    
+     <footer>
+     &copy; 2026 NETRA All Rights Reserved.
+        
+    </footer>
+
+    </div>
+
+
+    <script src = "script.js"></script>
+    
+</body>
+</html>
